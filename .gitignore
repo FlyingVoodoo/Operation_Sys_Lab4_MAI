@@ -1,0 +1,17 @@
+build/
+*.o
+*.so
+*.dylib
+*.a
+*.exe
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cbp
